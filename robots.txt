@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saurabhs051.github.io/system-design-notes/sitemap.xml
